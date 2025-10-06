@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Teacher_Login">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Let's Login In"
+        android:id="@+id/view1"
+        android:textSize="30dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="150dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome Back, Teacher"
+        android:id="@+id/view2"
+        android:layout_below="@id/view1"
+        android:textSize="20dp"
+        android:textColor="@color/black"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="15dp"
+        />
+
+    <EditText
+        android:layout_width="330dp"
+        android:layout_marginLeft="40dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/entPhEmailTeacher"
+        android:layout_marginTop="30dp"
+        android:layout_below="@id/view2"
+        android:drawableRight="@drawable/user"
+        android:hint="Phone no/Email"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:drawableEnd="@drawable/user"
+        android:background="@drawable/shape1"
+        android:inputType="phone|textEmailAddress"
+        />
+
+    <EditText
+        android:layout_width="330dp"
+        android:layout_marginLeft="40dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/entPasswordTeacher"
+        android:layout_marginTop="10dp"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:layout_below="@id/entPhEmailTeacher"
+        android:drawableRight="@drawable/lock"
+        android:hint="Password"
+        android:background="@drawable/shape1"
+        android:inputType="textPassword"
+        android:drawableEnd="@drawable/lock"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/forgotPasswordTeacher"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="29dp"
+        android:layout_marginTop="10dp"
+        android:text="Forgot Password?"
+        android:textColor="@color/black"
+        android:textSize="15dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="15dp"
+        android:layout_below="@id/entPasswordTeacher"
+        />
+
+    <Button
+        android:id="@+id/btnLogInTeacher"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/forgotPasswordTeacher"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="7dp"
+        android:backgroundTint="#0066ff"
+        android:text="Login"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:id="@+id/view3"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_below="@id/btnLogInTeacher"
+        android:layout_marginTop="20dp"
+        android:text="------------------Login With------------------"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/view3"
+        android:id="@+id/photoGoogle"
+        android:src="@drawable/google"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="15dp"
+        />
+
+    <Button
+        android:id="@+id/btngoToRegisTeacher"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/photoGoogle"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="7dp"
+        android:backgroundTint="#0066ff"
+        android:text="Create New Account"
+        android:textColor="@color/white" />
+
+
+</RelativeLayout>

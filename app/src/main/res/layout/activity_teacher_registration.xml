@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Teacher_Registration"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp">
+
+        <TextView
+            android:id="@+id/view5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Teacher Registration"
+            android:textColor="@color/black"
+            android:textSize="30dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="40dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entNameTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Name"
+            android:inputType="textPersonName"
+            android:textColor="@color/black"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/view5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="30dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entPhTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:inputType="number"
+            android:focusableInTouchMode="true"
+            android:focusable="true"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entNameTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entEmailTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textColor="@color/black"
+            android:focusableInTouchMode="true"
+            android:focusable="true"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entPhTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entPasswordTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:textColor="@color/black"
+            android:focusableInTouchMode="true"
+            android:focusable="true"
+            android:inputType="textPassword"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entEmailTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entCPasswordTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:textColor="@color/black"
+            android:focusableInTouchMode="true"
+            android:focusable="true"
+            android:inputType="textPassword"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entPasswordTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entAddressTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Address"
+
+            android:inputType="textMultiLine"
+            android:textColor="@color/black"
+            android:focusableInTouchMode="true"
+            android:focusable="true"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entCPasswordTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entGenderTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Gender"
+            android:textColor="@color/black"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:inputType="textPersonName"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entAddressTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/entDOBTeacher"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Date of Birth"
+            android:textColor="@color/black"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:inputType="date"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entGenderTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/TeacherSelectClass"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Select Class"
+            android:inputType="text"
+            android:textColor="@color/black"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/entDOBTeacher"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/TeacherSelectSubject"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Select Subject"
+            android:inputType="text"
+            android:textColor="@color/black"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/TeacherSelectClass"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/TeacherQulification"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Qualification"
+            android:textColor="@color/black"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:inputType="text"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/TeacherSelectSubject"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <EditText
+            android:id="@+id/TeacherExperirnce"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Year of Experience"
+            android:textColor="@color/black"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:inputType="text"
+            android:background="@drawable/shape1"
+            app:layout_constraintTop_toBottomOf="@id/TeacherQulification"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp" />
+
+        <Button
+            android:id="@+id/btnTeacherRegistration"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Registration"
+            app:layout_constraintTop_toBottomOf="@id/TeacherExperirnce"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp"
+            android:backgroundTint="#0066ff"
+            />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</ScrollView>

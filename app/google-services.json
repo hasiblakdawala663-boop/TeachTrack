@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "971309541942",
+    "project_id": "teachtrack-30e08",
+    "storage_bucket": "teachtrack-30e08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971309541942:android:cbf27803ef431f86f4c697",
+        "android_client_info": {
+          "package_name": "com.example.teachtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_Wzj6afzqouif_X4O2UlqBVQi-JtJoKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

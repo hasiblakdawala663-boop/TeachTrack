@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".OTP_Verification">
+
+    <TextView
+        android:id="@+id/tvOtpTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Verify OTP"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:textColor="@android:color/black"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/tvOtpMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter the 6-digit OTP sent to your phone"
+        android:textSize="16sp"
+        android:layout_below="@id/tvOtpTitle"
+        android:layout_marginTop="8dp"
+        android:layout_centerHorizontal="true"
+        android:textColor="@android:color/darker_gray"/>
+
+    <!-- OTP Input -->
+    <LinearLayout
+        android:id="@+id/otpLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvOtpMessage"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- OTP Digit Inputs (6 Digits) -->
+        <EditText
+            android:id="@+id/otpDigit1"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:inputType="number"
+            android:maxLength="1"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:hint="-"
+            android:importantForAccessibility="yes"
+            android:textAlignment="center"
+            android:backgroundTint="@android:color/darker_gray"/>
+
+        <EditText
+            android:id="@+id/otpDigit2"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:inputType="number"
+            android:maxLength="1"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:hint="-"
+            android:textAlignment="center"
+            android:backgroundTint="@android:color/darker_gray"/>
+
+        <EditText
+            android:id="@+id/otpDigit3"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:inputType="number"
+            android:maxLength="1"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:hint="-"
+            android:textAlignment="center"
+            android:backgroundTint="@android:color/darker_gray"/>
+
+        <EditText
+            android:id="@+id/otpDigit4"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:inputType="number"
+            android:maxLength="1"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:hint="-"
+            android:textAlignment="center"
+            android:backgroundTint="@android:color/darker_gray"/>
+
+        <EditText
+            android:id="@+id/otpDigit5"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:inputType="number"
+            android:maxLength="1"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:hint="-"
+            android:textAlignment="center"
+            android:backgroundTint="@android:color/darker_gray"/>
+
+        <EditText
+            android:id="@+id/otpDigit6"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:inputType="number"
+            android:maxLength="1"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:hint="-"
+            android:textAlignment="center"
+            android:backgroundTint="@android:color/darker_gray"/>
+    </LinearLayout>
+
+    <!-- Verify Button -->
+    <Button
+        android:id="@+id/btnVerifyOtp"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:text="Verify OTP"
+        android:layout_centerInParent="true"
+        android:layout_below="@id/otpLayout2"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/shape1"
+        android:backgroundTint="@android:color/holo_blue_light"
+        android:textColor="@android:color/white"/>
+
+    <!-- Resend OTP -->
+    <TextView
+        android:id="@+id/tvResendOtp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resend OTP"
+        android:textColor="@android:color/holo_blue_dark"
+        android:textSize="16sp"
+        android:layout_below="@id/btnVerifyOtp"
+        android:layout_marginTop="15dp"
+        android:layout_centerHorizontal="true"
+        android:clickable="true"
+        android:textStyle="bold"/>
+
+</RelativeLayout>

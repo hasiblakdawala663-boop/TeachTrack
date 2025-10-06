@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Student_Registration"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/view5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Registration"
+            android:textColor="@android:color/black"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp" />
+
+        <EditText
+            android:id="@+id/entNameStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Name"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:inputType="textPersonName"
+            app:layout_constraintTop_toBottomOf="@id/view5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="20dp" />
+
+        <EditText
+            android:id="@+id/entPhStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:importantForAutofill="no"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:inputType="phone"
+            app:layout_constraintTop_toBottomOf="@id/entNameStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/entEmailStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:inputType="textEmailAddress"
+            app:layout_constraintTop_toBottomOf="@id/entPhStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/entPasswordStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:textColor="@color/black"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:background="@drawable/shape1"
+            android:inputType="textPassword"
+            app:layout_constraintTop_toBottomOf="@id/entEmailStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/entCPasswordStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:inputType="textPassword"
+            app:layout_constraintTop_toBottomOf="@id/entPasswordStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+
+
+
+
+        <EditText
+            android:id="@+id/entAddressStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Address"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:inputType="textPostalAddress"
+            app:layout_constraintTop_toBottomOf="@id/entCPasswordStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/entGenderStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Gender"
+            android:focusableInTouchMode="false"
+            android:focusable="false"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:inputType="textCapWords"
+            app:layout_constraintTop_toBottomOf="@id/entAddressStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/entDOBStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Date of Birth"
+            android:focusableInTouchMode="false"
+            android:focusable="false"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:inputType="date"
+            app:layout_constraintTop_toBottomOf="@id/entGenderStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/entStudSelectClass"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Select Class"
+            android:textColor="@color/black"
+            android:focusableInTouchMode="false"
+            android:focusable="false"
+            android:background="@drawable/shape1"
+            android:inputType="text"
+            app:layout_constraintTop_toBottomOf="@id/entDOBStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/entStudAccedemicYear"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Accedemic Year"
+            android:textColor="@color/black"
+            android:background="@drawable/shape1"
+            android:inputType="date"
+            android:focusableInTouchMode="false"
+            android:focusable="false"
+            app:layout_constraintTop_toBottomOf="@id/entStudSelectClass"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp" />
+
+
+
+
+        <Button
+            android:id="@+id/btnStudentRegistration"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Register"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#0066FF"
+            android:textAllCaps="false"
+            android:padding="12dp"
+            app:layout_constraintTop_toBottomOf="@id/entStudAccedemicYear"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="32dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</ScrollView>
